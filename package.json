@@ -1,0 +1,1 @@
+{"description":"One-Line Memecoin Pitch entry for make.fun — $TUPPERWARE ($TUPP)","engines":{"node":">=22"},"license":"MIT","main":"main.ts","name":"one-line-memecoin-pitch","scripts":{"start":"node main.ts"},"type":"module","version":"1.0.0"}
